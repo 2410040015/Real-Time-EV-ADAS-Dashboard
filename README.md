@@ -1,17 +1,30 @@
-# Real-Time-EV-ADAS-Dashboard
-# ⚡ EV ADAS Real-Time Telemetry Dashboard (Internship Project)
 
-![EV ADAS Dashboard Preview](EV_ADAS_Dashboard_—_Blue_Pill.png)
+Real-Time-EV-ADAS-Dashboard
 
-## Overview
-A real-time Electric Vehicle (EV) and Advanced Driver Assistance Systems (ADAS) monitoring dashboard developed in Python during my internship. The interface visualizes live vehicle speed, battery state of charge, motor telemetry, and collision-avoidance alerts in a single driver display.
 
-## Key Dashboard Features
-* **Speed & History Tracking:** Live speedometer gauge (`km/h`) paired with a real-time speed history graph.
-* **Battery & Drive Mode:** Displays battery percentage (`99.9%`), estimated remaining range (`km`), and active driving mode (`NORMAL`).
-* **EV Powertrain Metrics:** Monitors Motor Torque (`Nm`), Accelerator & Brake percentages, Motor Temperature (`°C`), Fault codes, and Alarm status (`CRITICAL`).
-* **ADAS Bird's-Eye View:** Visualizes lane position, proximity distance (`cm`) to surrounding vehicles, and Time-to-Collision (`TTC`) warnings.
+⚡ EV ADAS Dashboard (STM32 + Python)
 
-## Project Presentation & Demo
-* **Presentation:** `ppt for internship.pptx` (click the file in the repository list above to view or download)
-* **Video Demonstration:** [Watch the Live Demo Video](https://drive.google.com/file/d/1SZb9wGT6XBTF7i_rMjAEULEtkluu34oC/view?usp=drive_link)
+
+About the Project
+
+An Electric Vehicle (EV) and Advanced Driver Assistance Systems (ADAS) monitoring dashboard built during my internship. Firmware written in STM32CubeIDE runs on a simulated STM32 Blue Pill board in PICSimLab, sending live sensor values over UART to a Python dashboard.
+
+Hardware Simulation Setup (PICSimLab)
+
+• Microcontroller: STM32 Blue Pill (STM32F103C8T6) programmed using STM32CubeIDE
+• Potentiometers: Simulate Accelerator Pedal (ACC_P), Brake Pedal (BRK_P), Battery Charge (SOC), and Motor Temperature (M_TEMP)
+• Ultrasonic Sensors (HC-SR04): Measure Front, Left, and Right obstacle distances for collision alerts and Blind Spot Detection (BSD)
+• Outputs: Status LEDs (COL, BSD_L, BSD_R) and Virtual Terminal (VTerm) sending data via UART
+
+Python Dashboard Features
+
+• Speed & History: Live speedometer (km/h) and speed graph.
+• Battery & Mode: Shows battery percentage (99.9%), estimated range (km), and driving mode (NORMAL).
+• EV Metrics: Displays Motor Torque (Nm), Accelerator/Brake %, Motor Temperature (°C), Fault codes, and Alarm status (CRITICAL).
+• ADAS Bird's-Eye View: Shows front vehicle distance (cm), Time-to-Collision (TTC), and left/right blind spot warnings.
+
+Project Files, Presentation & Links
+
+• Python Source Code: [] (click the file above to view the code)
+• Presentation: [ADD-PPT-FILENAME.pptx] (click the file above to view or download)
+• Video Demonstration: Watch the Live Demo Video
