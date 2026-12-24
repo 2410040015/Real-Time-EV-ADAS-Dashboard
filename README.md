@@ -25,6 +25,6 @@ Python Dashboard Features
 
 Project Files, Presentation & Links
 
-• Python Source Code: [ppt for internship.pptx] (click the file above to view the code)
-• Presentation: [ADD-PPT-FILENAME.pptx] (click the file above to view or download)
-• Video Demonstration: Watch the Live Demo Video
+• Python Source Code: [dashboard.py] (click the file above to view the code)
+• Presentation: [ppt for internship.pptx] (click the file above to view or download)
+• Video Demonstration: Watch the Live Demo Video(https://drive.google.com/file/d/1SZb9wGT6XBTF7i_rMjAEULEtkluu34oC/view?usp=drive_link)
