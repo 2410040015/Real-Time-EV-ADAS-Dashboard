@@ -1,7 +1,7 @@
 # Real-Time-EV-ADAS-Dashboard
 # ⚡ EV ADAS Real-Time Telemetry Dashboard (Internship Project)
 
-![EV ADAS Dashboard Preview](PASTE-YOUR-EXACT-IMAGE-FILENAME-HERE)
+![EV ADAS Dashboard Preview](EV_ADAS_Dashboard_—_Blue_Pill.png)
 
 ## Overview
 A real-time Electric Vehicle (EV) and Advanced Driver Assistance Systems (ADAS) monitoring dashboard developed in Python during my internship. The interface visualizes live vehicle speed, battery state of charge, motor telemetry, and collision-avoidance alerts in a single driver display.
@@ -13,5 +13,5 @@ A real-time Electric Vehicle (EV) and Advanced Driver Assistance Systems (ADAS) 
 * **ADAS Bird's-Eye View:** Visualizes lane position, proximity distance (`cm`) to surrounding vehicles, and Time-to-Collision (`TTC`) warnings.
 
 ## Project Presentation & Demo
-* **Presentation:** `[PASTE-YOUR-PPT-FILENAME-HERE.pptx]` (click the file in the repository list above to view or download)
+* **Presentation:** `ppt for internship.pptx` (click the file in the repository list above to view or download)
 * **Video Demonstration:** [Watch the Live Demo Video](https://drive.google.com/file/d/1SZb9wGT6XBTF7i_rMjAEULEtkluu34oC/view?usp=drive_link)
